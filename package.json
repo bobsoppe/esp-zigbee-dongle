@@ -16,14 +16,14 @@
     "snapshot": "tsci snapshot"
   },
   "devDependencies": {
-    "@tscircuit/circuit-json-util": "0.0.135",
+    "@tscircuit/circuit-json-util": "0.0.136",
     "@tscircuit/soup-util": "0.0.41",
     "@types/node": "22.20.7",
     "@types/react": "19.3.3",
     "circuit-json": "0.0.563",
     "circuit-json-to-bom-csv": "0.0.28",
     "circuit-json-to-pnp-csv": "0.0.23",
-    "tscircuit": "0.0.3300",
+    "tscircuit": "0.0.3301",
     "typescript": "5.9.3"
   },
   "trustedDependencies": [],
