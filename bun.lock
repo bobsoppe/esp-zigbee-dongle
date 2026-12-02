@@ -12,7 +12,7 @@
         "@tscircuit/soup-util": "0.0.41",
         "@types/node": "22.20.7",
         "@types/react": "19.3.3",
-        "circuit-json": "0.0.564",
+        "circuit-json": "0.0.565",
         "circuit-json-to-bom-csv": "0.0.28",
         "circuit-json-to-pnp-csv": "0.0.23",
         "tscircuit": "0.0.3305",
@@ -250,7 +250,7 @@
 
     "calculate-packing": ["calculate-packing@0.0.90", "", { "peerDependencies": { "@tscircuit/circuit-json-util": "*", "typescript": "^5" } }, "sha512-DcmNPrTrUtrDyGVGD6EBN/WnR9/Eln21OnXC58bGnWS/3LCu4jjV68AW0BUVIJ8El6SUUkBbhJ4jEPvzGmg6Jg=="],
 
-    "circuit-json": ["circuit-json@0.0.564", "", { "peerDependencies": { "format-si-unit": "*" } }, "sha512-PTE4iMyPApHpQjnZAFSrB2wL3gtyjFnlYSuMDQjCilNjlO1EZs/wQ+oEQQGcJsRmESDprxxh2U/ELR+I1lPwBw=="],
+    "circuit-json": ["circuit-json@0.0.565", "", { "peerDependencies": { "format-si-unit": "*" } }, "sha512-dAvuQGYfSCYBiY85NULHnoKYacEVPwTl5ocoShVVLQb9zdPRq3rgaixrHIFtwF2I1dctHS3/V1GjdWDB6ywsfQ=="],
 
     "circuit-json-to-bom-csv": ["circuit-json-to-bom-csv@0.0.28", "", { "dependencies": { "format-si-prefix": "^0.3.2", "lucide-react": "^1.23.0", "papaparse": "^5.4.1", "react": "^19.2.7", "react-dom": "^19.2.7" }, "peerDependencies": { "typescript": "^5.0.0" } }, "sha512-sjqzRRi1+4n/UgFyekq5nKkhXk3gwVpCXkqqvdIwRtMLezR3VRJ9xZ+P0IiV6JrQmuVEHBOsm7rFEXDj9pOaVA=="],
 
@@ -567,6 +567,8 @@
     "loose-envify/js-tokens": ["js-tokens@4.0.0", "", {}, "sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ=="],
 
     "react-reconciler/scheduler": ["scheduler@0.26.0", "", {}, "sha512-NlHwttCI/l5gCPR3D1nNXtWABUmBwvZpEQiD4IXSbIDq8BzLIK/7Ir5gTFSGZDUu37K5cMNp0hFtzO38sC7gWA=="],
+
+    "tscircuit/circuit-json": ["circuit-json@0.0.564", "", { "peerDependencies": { "format-si-unit": "*" } }, "sha512-PTE4iMyPApHpQjnZAFSrB2wL3gtyjFnlYSuMDQjCilNjlO1EZs/wQ+oEQQGcJsRmESDprxxh2U/ELR+I1lPwBw=="],
 
     "tscircuit/circuit-json-to-pnp-csv": ["circuit-json-to-pnp-csv@0.0.20", "", { "dependencies": { "papaparse": "^5.4.1" }, "peerDependencies": { "@tscircuit/circuit-json-util": "*", "@tscircuit/soup-util": "*", "circuit-json": "*", "typescript": "*" } }, "sha512-8zKl6jNSvhLcVfOz4D7pGyEyNlzZ5WedPPGxEKikhDVANJ7n10ecruszHb6krqsIsNS8yGPJUlQM0RBZ+dXjtQ=="],
 
