@@ -12,7 +12,7 @@
         "@tscircuit/soup-util": "0.0.41",
         "@types/node": "22.20.7",
         "@types/react": "19.3.3",
-        "circuit-json": "0.0.566",
+        "circuit-json": "0.0.567",
         "circuit-json-to-bom-csv": "0.0.28",
         "circuit-json-to-pnp-csv": "0.0.23",
         "tscircuit": "0.0.3313",
@@ -250,7 +250,7 @@
 
     "calculate-packing": ["calculate-packing@0.0.90", "", { "peerDependencies": { "@tscircuit/circuit-json-util": "*", "typescript": "^5" } }, "sha512-DcmNPrTrUtrDyGVGD6EBN/WnR9/Eln21OnXC58bGnWS/3LCu4jjV68AW0BUVIJ8El6SUUkBbhJ4jEPvzGmg6Jg=="],
 
-    "circuit-json": ["circuit-json@0.0.566", "", { "peerDependencies": { "format-si-unit": "*" } }, "sha512-mAT0BfAQtg6sRN77QVKQM4lA8VFDii/vnMFXtVNCSkTjYry2Pj0hPQZEom48yWYjRsiSlDLRbm556ar/TYcKdg=="],
+    "circuit-json": ["circuit-json@0.0.567", "", { "peerDependencies": { "format-si-unit": "*" } }, "sha512-VUZFNb4WDFnGpg/jtXiCGIS/IKHFEUUEhrOlgS7R7eOwZJdlqEu/tvwI/j+3ZZ1Q1DyeaM1CAVYxSZdwu9fvXQ=="],
 
     "circuit-json-to-bom-csv": ["circuit-json-to-bom-csv@0.0.28", "", { "dependencies": { "format-si-prefix": "^0.3.2", "lucide-react": "^1.23.0", "papaparse": "^5.4.1", "react": "^19.2.7", "react-dom": "^19.2.7" }, "peerDependencies": { "typescript": "^5.0.0" } }, "sha512-sjqzRRi1+4n/UgFyekq5nKkhXk3gwVpCXkqqvdIwRtMLezR3VRJ9xZ+P0IiV6JrQmuVEHBOsm7rFEXDj9pOaVA=="],
 
