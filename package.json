@@ -20,10 +20,10 @@
     "@tscircuit/soup-util": "0.0.41",
     "@types/node": "22.20.8",
     "@types/react": "19.3.4",
-    "circuit-json": "0.0.567",
+    "circuit-json": "0.0.575",
     "circuit-json-to-bom-csv": "0.0.28",
     "circuit-json-to-pnp-csv": "0.0.23",
-    "tscircuit": "0.0.3321",
+    "tscircuit": "0.0.3390",
     "typescript": "5.9.3"
   },
   "trustedDependencies": [],
